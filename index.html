@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Diseño Web</title>
+
+  <!-- BOOTSTRAP 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light text-dark">
+
+  <!-- NAVBAR PROFESIONAL -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-white fs-4" href="index.html">Tecnologías Emergentes</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Inteligencia Artificial</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="ia.html#seccion-ia">¿Qué es IA?</a></li>
+                <li><a class="dropdown-item" href="ia.html#tipos-ia">Tipos de IA</a></li>
+                <li><a class="dropdown-item" href="ia.html#aplicaciones">Aplicaciones</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Machine Learning</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="ml.html#fundamentos">Fundamentos</a></li>
+                <li><a class="dropdown-item" href="ml.html#tipos-de-aprendizajes">Tipos de aprendizaje</a></li>
+                <li><a class="dropdown-item" href="ml.html#usos-ml">Usos</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Tecnologías Emergentes</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="emergentes.html#seccion-tecnologia-emergentes">RV y RA</a></li>
+                <li><a class="dropdown-item" href="emergentes.html#blockchain">Blockchain</a></li>
+                <li><a class="dropdown-item" href="emergentes.html#internet-IOT">Internet de las Cosas</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Tendencias 2025</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="tendencias.html#tendencias-2025">Agentes de IA</a></li>
+                <li><a class="dropdown-item" href="tendencias.html#tendencias-2025">XR y 5G/6G</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contactos</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section class="bg-dark text-white text-center d-flex align-items-center" 
+           style="min-height: 50vh; background: url('imagenes/tendencias-tecnologicas.jpg') center/cover no-repeat;">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Bienvenidos a la Era de la Innovación</h1>
+      <p class="lead mb-4">Explora las tecnologías emergentes que están transformando el mundo empresarial.</p>
+      <a href="ia.html" class="btn btn-lg btn-light text-primary fw-bold shadow">Comenzar</a>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container my-5">
+
+    <!-- SECCIÓN EQUIPO -->
+    <section class="mb-5">
+      <h2 class="h2 text-primary fw-bold text-center mb-4">Nuestro Equipo</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <div class="card-body text-center">
+	      <figure>
+                  <img src="imagen/ana.jpg" 
+                    alt="Foto de Ana Estefanía Guanotuña" 
+                    width="250" height="250" loading="lazy">
+                <figcaption>
+              <h5 class="card-title fw-bold">Ana Estefanía Guanotuña</h5>
+              <p class="card-text text-muted">Líder de Proyecto</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <div class="card-body text-center">
+		<figure>
+                  <img src="imagen/karla.jpg" 
+                    alt="Foto de Karla Ivette Chóez Muñiz" 
+                    width="250" height="250" loading="lazy">
+                <figcaption>
+              <h5 class="card-title fw-bold">Karla Ivette Chóez Muñiz</h5>
+              <p class="card-text text-muted">Desarrolladora Frontend</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <div class="card-body text-center">
+	      <figure>
+                  <img src="imagen/mayerly.jpg" 
+                    alt=" Foto Mayerly Maylee Chóez Domínguez" 
+                    width="250" height="250" loading="lazy">
+                <figcaption>
+              <h5 class="card-title fw-bold">Mayerly Maylee Chóez Domínguez</h5>
+              <p class="card-text text-muted">Diseñadora UX/UI</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <div class="card-body text-center">
+	      <img src="imagen/gabriel.jpg" 
+                    alt="Foto de Gabriel Romario Mendoza Barzallo" 
+                    width="250" height="250" loading="lazy">
+                <figcaption>
+              <h5 class="card-title fw-bold">Gabriel Romario Mendoza Barzallo</h5>
+              <p class="card-text text-muted">Desarrollador Backend</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <div class="card-body text-center">
+	      <figure>
+                  <img src="imagen/andres.jpg" 
+                    alt="Foto de Andres Abel Mendoza Barzallo" 
+                    width="250" height="250" loading="lazy">
+                <figcaption>
+              <h5 class="card-title fw-bold">Andres Abel Mendoza Barzallo</h5>
+              <p class="card-text text-muted">Tester QA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <div class="card-body text-center">
+	      <figure>
+                  <img src="imagen/jean.jpg" 
+                    alt="Foto de Jean Pierre Torres Guilindro" 
+                    width="250" height="250" loading="lazy">
+                <figcaption>
+              <h5 class="card-title fw-bold">Jean Pierre Torres Guilindro</h5>
+              <p class="card-text text-muted">Documentación & Soporte</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mx-auto">
+          <div class="card shadow border-0">
+            <div class="card-body text-center">
+	      <img src="imagen/samantha.jpg" 
+                    alt="Foto de Arianna Samantha Matute Carbo" 
+                    width="250" height="250" loading="lazy">
+                <figcaption>
+              <h5 class="card-title fw-bold">Arianna Samantha Matute Carbo</h5>
+              <p class="card-text text-muted">Investigación & Contenido</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER PROFESIONAL -->
+  <footer class="bg-primary text-white py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-2">&copy; 2025 Proyecto Final | Grupo 2</p>
+      <a href="https://www.docusign.com/es-mx/blog/que-son-tecnologias-emergentes" 
+         class="text-white text-decoration-none me-3">Recursos</a>
+      <a href="repositorio-git-url" class="text-white text-decoration-none">Código Fuente</a>
+    </div>
+  </footer>
+
+  <!-- BOOTSTRAP JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
